@@ -1,138 +1,278 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>ASPHALT 9</title>
-	<link rel="stylesheet" type="text/css" href="page1style.css">
-	<link rel="stylesheet" type="text/css" href="info.css">
-	<script type="text/javascript" src="animation.js"></script>
-	<script type="text/javascript" src="btnslider.js"></script>
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
-	<style type="text/css">
-		*{
-			font-family: 'Bebas Neue', cursive;
-			color: whitesmoke;
-		}
-	</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Asphalt 9 Fan Hub</title>
+    <meta
+        name="description"
+        content="A responsive fan-made Asphalt 9 website featuring game highlights, platform links, screenshots, and a contact page."
+    >
+    <link rel="stylesheet" href="page1style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+    <!-- Shared scripts: slider/contact helpers and scroll-based reveal animations. -->
+    <script src="slider.js" defer></script>
+    <script src="scroll-animations.js" defer></script>
 </head>
-<body class="load">
-	<div class="vidcontain">
-			<video autoplay loop muted plays-inline class="video">
-				<source src="videos/asphalt9.mp4" type="video/mp4">
-			</video>
-		</div>
-	<div class="gradMain">
-		<div class="logoimage">
-			<img class="imgsrc" src="images/Asphalt9Legends_Black_EN.png">
-		</div>
-		<section class="details">
-			
-		</section>
-	</div>
-	<!--	Header section 1st page		-->
-	<header class="headerContain">	
-		<!--main nav-->
-		<nav class="links">
-			<img class="logo" src="images/9logo.png">
-			<a href="https://asphalt-9-legends.en.softonic.com/" class="download" target="_blank">Download Now</a>
-			<a class="home" href="#homepage">Home</a>
-			
-			<a href="info.html" class="lnk">About</a>
-			<a href="info.html" class="lnk">Contact Us</a>
-			<a href="gallery.html" class="lnk">Gallery</a>
-			
-		</nav>
-		<!--background video-->
-		<hr>
+<body class="page page-home">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-		<section class="DwnLd">
-			<a class="appear" href="http://gmlft.co/A9WebIOSFP" target="_blank">
-				<img src="logos/Apple download.jpeg">
-			</a>
-			<a class="appear" href="https://gmlft.co/Asphalt9-Galaxystore" target="_blank">
-				<img src="logos/galaxyapp.jpg" width="230px">
-			</a>
-			<a class="appear" href="http://gmlft.co/A9WebGPFP" target="_blank">
-				<img src="logos/downloadAndroid.jpeg">
-			</a>
-			<a class="appear" href="http://gmlft.co/A9WebW10FP" target="_blank">
-				<img src="logos/windowsdownload.jpeg">
-			</a>
-		</section>
-	</header>
-	<!--	Header section 1st page		-->
+    <!-- Header: shared site branding, navigation, and a persistent download button. -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="brand" href="index.html">
+                <img class="brand__mark" src="images/9logo.png" alt="Asphalt 9 logo">
+                <span class="brand__text">Asphalt 9 Fan Hub</span>
+            </a>
 
-	<!--	Home page	-->
-	<div class="homecontainer load">
-		<!--	background image	-->
-		<div class="pic">
-			<img class="homebg" src="images/images.jpeg-12.jpg" width="100%" height="100%">
-		</div>
+            <nav aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="info.html#overview">About</a></li>
+                    <li><a href="info.html#modes">Modes</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="info.html#contact">Contact</a></li>
+                </ul>
+            </nav>
 
-		<div class="grad"></div>
+            <a
+                class="button button--small"
+                href="https://asphalt-9-legends.en.softonic.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Download
+            </a>
+        </div>
+    </header>
 
-		<section class="glass">
+    <main id="main">
+        <!-- Hero: first-view section with reveal animations on the copy and summary panel. -->
+        <section class="hero hero--home">
+            <div class="hero__overlay"></div>
+            <div class="container hero__layout">
+                <div class="hero__copy reveal" data-direction="left" data-delay="80">
+                    <p class="eyebrow">Arcade Racing Showcase</p>
+                    <h1>Feel the speed, boost, and spectacle of Asphalt 9.</h1>
+                    <p>
+                        This refreshed fan site highlights what makes Asphalt 9 memorable: high-speed
+                        arcade handling, exotic cars, dramatic tracks, and a polished multi-page
+                        experience that now works far better on mobile and desktop.
+                    </p>
 
-			<style type="text/css">
-				.glass{
-					overflow: hidden;
-				}
-			</style>			
-			
-			<div class="homepage" id="homepage">
-		
-				<section class="appear text">
-					<h3>About</h3>
-					<p>Asphalt 9: Legends is an arcade racing video game developed and published by Gameloft as part of the Asphalt series. It was released on February 26th, 2018 for iOS in the Philippines as a soft launch, and it was released worldwide on July 25th, 2018.</p><br>
-					<h3>Cars</h3>
-					<p>
-						The gameplay in Asphalt 9 is similar to the other Asphalt games with noticeable differences in graphics and design. There were 48 cars featured in the game when soft-launched, but the worldwide release saw the introduction of 4 new cars, leading to 52 cars. There are now currently 175 cars as of the July 2022 update.
-					</p><br>
-					<h3>
-						Split screen
-					</h3>
-					<p>
-						The game supports up to 8 players in online play free-for-all and up to four player local split screen. Split screen functionality allows players to race on one of the 42 tracks available, with up to 3 local opponents with the new offline gameplay mode.
-					</p><br>
+                    <div class="button-row">
+                        <a
+                            class="button"
+                            href="https://asphalt-9-legends.en.softonic.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Download the Game
+                        </a>
+                        <a class="button button--ghost" href="gallery.html">Browse Screenshots</a>
+                    </div>
+                </div>
 
-					<h3>Storyline</h3>
-					<p>
-						This new version has an average download size of 1.5GB on Android, almost the same as the previous game. But it brings <strong>a new storyline</strong>, seasons and controls. There are two gaming modes; online multiplayer and career mode. The career mode has different seasons with events and tasks.
-					</p>
-				</section>
-				<script type="text/javascript" src="slider.js"></script>
-				<section class="appear carousel">
-					<img name="slide" class="slide" width="400px" height="300px">
-				</section>
-			</div>
-		</section>
-	</div>
+                <aside class="hero__panel reveal" data-direction="right" data-delay="180" aria-label="Quick highlights">
+                    <img
+                        class="hero__panel-logo"
+                        src="images/Asphalt_9_legend.png"
+                        alt="Asphalt 9 Legends wordmark"
+                    >
 
-	<footer class="socialshome">
+                    <div class="stat-list">
+                        <div class="stat">
+                            <span>Style</span>
+                            <strong>Arcade racing</strong>
+                        </div>
+                        <div class="stat">
+                            <span>Focus</span>
+                            <strong>Drifting, nitro, takedowns</strong>
+                        </div>
+                        <div class="stat">
+                            <span>Modes</span>
+                            <strong>Career and multiplayer</strong>
+                        </div>
+                        <div class="stat">
+                            <span>Local hub</span>
+                            <strong>Home, info, gallery</strong>
+                        </div>
+                    </div>
 
-		<style type="text/css">
-			footer{
-				margin-top: 36.5rem;
-			}
-		</style>
+                    <p class="hero__note">
+                        Built as a clean, responsive static site with safer contact behavior and more
+                        reliable navigation.
+                    </p>
+                </aside>
+            </div>
+        </section>
 
-		<div class="f-links">
-			<img class="logo" src="images/9logo.png">
-			<a href="https://asphalt-9-legends.en.softonic.com/" class="download" target="_blank">Download Now</a>
-			<a class="home" href="#homepage">Home</a>
-			
-			<a href="info.html" class="lnk">About</a>
-			<a href="info.html" class="lnk">Contact Us</a>
-			<a href="gallery.html" class="lnk">Gallery</a>
-		</div>
-		<div class="copyright">
-			
-		</div>
-	</footer>
+        <!-- Platform section: each platform card reveals from a different direction while scrolling. -->
+        <section class="section">
+            <div class="container">
+                <div class="section-heading reveal" data-direction="up">
+                    <p class="eyebrow">Platforms</p>
+                    <h2>Choose your preferred way to race.</h2>
+                    <p>
+                        The platform links below open official or game-related download pages in a new
+                        tab and now use safer external-link behavior.
+                    </p>
+                </div>
 
-	<!-- src="images/images.jpeg-3.jpg" -->
+                <div class="platform-grid">
+                    <a
+                        class="card platform-card reveal"
+                        data-direction="left"
+                        data-delay="40"
+                        href="https://gmlft.co/A9WebIOSFP"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src="logos/Apple download.jpeg" alt="Download on the App Store badge">
+                        <span>iPhone and iPad</span>
+                    </a>
+
+                    <a
+                        class="card platform-card reveal"
+                        data-direction="up"
+                        data-delay="120"
+                        href="https://gmlft.co/Asphalt9-Galaxystore"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src="logos/galaxyapp.jpg" alt="Galaxy Store download badge">
+                        <span>Samsung Galaxy Store</span>
+                    </a>
+
+                    <a
+                        class="card platform-card reveal"
+                        data-direction="down"
+                        data-delay="180"
+                        href="https://gmlft.co/A9WebGPFP"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src="logos/downloadAndroid.jpeg" alt="Get it on Google Play badge">
+                        <span>Android</span>
+                    </a>
+
+                    <a
+                        class="card platform-card reveal"
+                        data-direction="right"
+                        data-delay="240"
+                        href="https://gmlft.co/A9WebW10FP"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img src="logos/windowsdownload.jpeg" alt="Download for Windows badge">
+                        <span>Windows</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature section: compact cards that animate upward into place as they enter view. -->
+        <section class="section section--contrast">
+            <div class="container">
+                <div class="section-heading reveal" data-direction="right">
+                    <p class="eyebrow">Why It Works</p>
+                    <h2>The biggest reasons Asphalt 9 still stands out.</h2>
+                    <p>
+                        The original site had good source material, so this section keeps the core ideas
+                        while presenting them in a much more readable layout.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+                    <article class="card feature-card reveal" data-direction="up" data-delay="40">
+                        <h3>Arcade Handling</h3>
+                        <p>
+                            The game leans into dramatic drifting, aggressive nitro use, and quick
+                            decision-making rather than pure simulation driving.
+                        </p>
+                    </article>
+
+                    <article class="card feature-card reveal" data-direction="up" data-delay="120">
+                        <h3>Dream Garage</h3>
+                        <p>
+                            Hypercars, supercars, and concept vehicles give the game a strong collectible
+                            identity that fits its high-energy tone.
+                        </p>
+                    </article>
+
+                    <article class="card feature-card reveal" data-direction="up" data-delay="200">
+                        <h3>Multiple Ways to Play</h3>
+                        <p>
+                            Career events, online competition, and club progression help the experience
+                            feel bigger than a simple race-to-race structure.
+                        </p>
+                    </article>
+
+                    <article class="card feature-card reveal" data-direction="up" data-delay="280">
+                        <h3>Showpiece Tracks</h3>
+                        <p>
+                            Tracks are designed for spectacle, with shortcuts, jumps, hazards, and
+                            strong visual contrast that rewards replaying races.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showcase section: the slider and supporting copy now reveal from opposite directions. -->
+        <section class="section">
+            <div class="container showcase">
+                <div class="slider-frame reveal" data-direction="left">
+                    <img
+                        class="slider-image"
+                        data-slider-image
+                        data-slider-images="homeimages/images - 2022-09-20T220227.748.jpeg|homeimages/images - 2022-09-20T220237.882.jpeg|homeimages/images - 2022-09-20T220246.041.jpeg|homeimages/images - 2022-09-20T220253.945.jpeg|homeimages/images - 2022-09-20T220334.804.jpeg"
+                        src="homeimages/images - 2022-09-20T220227.748.jpeg"
+                        alt="Asphalt 9 gameplay screenshot"
+                    >
+                </div>
+
+                <div class="card reveal" data-direction="right" data-delay="120">
+                    <div class="section-heading section-heading--compact">
+                        <p class="eyebrow">Showcase</p>
+                        <h2>Quick facts for first-time visitors.</h2>
+                    </div>
+
+                    <p class="card-copy">
+                        Asphalt 9 launched in 2018 and quickly became known for its cinematic visuals,
+                        fast pacing, and approachable controls. It is still best presented with bold
+                        imagery, which is why the refreshed homepage now leads with strong visual blocks
+                        instead of broken video and script references.
+                    </p>
+
+                    <ul class="checklist">
+                        <li>Cleaner hierarchy with a proper hero section</li>
+                        <li>Responsive cards instead of fixed-position layouts</li>
+                        <li>Working screenshot slider with safer JavaScript</li>
+                        <li>Consistent links to About, Gallery, and Contact</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer: repeated navigation and a shared year that is filled in by JavaScript. -->
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <div>
+                <p class="footer__title">Asphalt 9 Fan Hub</p>
+                <p class="footer__meta">Fan-made static website refresh.</p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="info.html#overview">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="info.html#contact">Contact</a>
+            </nav>
+
+            <p class="footer__meta">&copy; <span data-year></span> Asphalt 9 Fan Hub</p>
+        </div>
+    </footer>
 </body>
 </html>

@@ -1,294 +1,167 @@
-
-
-*{
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+/* Info page hero background: swaps the shared hero image for the about page artwork. */
+.hero--info::before {
+    background-image: url("images/images - 2022-09-20T204120.732.jpeg");
 }
 
-body{
-	overflow: hidden;
-	overflow-y: scroll;
+/* Shared content grids: reused for overview cards, mode cards, and contact layout. */
+.content-grid,
+.mode-grid,
+.contact-layout {
+    display: grid;
+    gap: 1.25rem;
 }
 
-.glass{
-	position: absolute;
-	background: white;
-	height: 80vh;
-	width: 60vw;
-	background: linear-gradient(to right, rgba(135, 135, 135, 0.2), rgba(255, 255, 255, 0.1));
-	border-radius: 2vh;
-	z-index: 2;
-	backdrop-filter: blur(0.3rem);
-	display: grid;
-	grid-template-columns:repeat(2, 1fr);
-	/*scroll-behavior: auto;*/
-	overflow-y: scroll;
-	transform: translate(35%, 15%);
-	z-index: 5;
-	padding: 2rem;
+/* Two-column content layout: text and image sit side by side on wider screens. */
+.content-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.aboutcontainer{
-	transform: translateY(-100vh);
-	height: 100vh;
+/* Mode grid: responsive card layout for the list of game modes. */
+.mode-grid {
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
 }
 
-/*.aboutpage{
-	display: grid;
-	grid-template-columns:repeat(2, 1fr);
-}*/
-
-.aboutpage .text{
-	padding: 4.5rem;
-	/*transform: translateY(15vh);*/
-	height: 50%;
-	z-index: 25;
-	color: whitesmoke;
-	font-family: cursive;
-	font-size: 1.5rem;
-}  
-
-.aboutpage .text2{
-	padding: 3rem;
-	/*transform: translateY(2vh);*/
-	height: 50%;
-	z-index: 25;
-	color: whitesmoke;
-	font-family: cursive;
-	font-size: 1.5rem;
-} 
-
-.aboutpage .text3{
-	padding: 4rem;
-	/*transform: translateY(-3vh);*/
-	height: 50%;
-	z-index: 25;
-	color: whitesmoke;
-	font-family: cursive;
-	font-size: 1.5rem;
-} 
-
-h4{
-	color: #c69501;
+/* Contact layout: splits map/details and form into separate columns. */
+.contact-layout {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: start;
 }
 
-.inf{
-	color: red;
-	font-weight: 700;
+/* Overview image card: keep the image cropped cleanly inside the shared card surface. */
+.content-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: calc(var(--radius-md) - 2px);
 }
 
-strong{
-	color: #0dcbd8;
+/* Review quote: slightly larger quote text to separate it from body copy. */
+.review-card blockquote {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--text);
 }
 
-.svg{
-	z-index: 5;
-	margin-top: 8vh;
-	margin-left: 3vw;
-	width: 6vw;
-	height: 12vh;
-
+/* Review attribution: secondary line below the quote with softer visual weight. */
+.review-card cite {
+    display: block;
+    margin-top: 1rem;
+    color: var(--accent-soft);
+    font-style: normal;
 }
 
-
-.logoimage2{
-	margin-top: 7rem;
-	margin-left: 1rem;
-	/*width: 40vw;*/
-	height: 10vh;
-	z-index: 3;
-	
+/* Contact detail list: simple stacked contact metadata rows. */
+.contact-list {
+    display: grid;
+    gap: 0.6rem;
+    margin: 1rem 0 1.5rem;
 }
 
-.logoimage2 .imgsrc{
-	width: 100%;
-	height: 100%;
+/* Contact detail paragraph reset: prevent extra spacing inside the list. */
+.contact-list p {
+    margin: 0;
 }
 
-.contactUs{
-	display: grid;
-	grid-template-columns: repeat(2, 1fr);
-	width: 100vw;
-	height: 100vh;
-	margin-left:0rem;
-	transform: translateY(-100vh);
-	z-index: 2;
+/* Contact detail links: accent color to draw attention to the email address. */
+.contact-list a {
+    color: var(--accent-soft);
 }
 
-.contactUs .Title{
-	position: absolute;
-	z-index: 5;
-	color: whitesmoke;
-	font-size: 7rem;
-	margin-top: 6rem;
-	margin-left: 3rem;
+/* Map frame: clipped responsive wrapper for the embedded office map. */
+.map-frame {
+    overflow: hidden;
+    min-height: 320px;
+    margin-top: 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.03);
 }
 
-.contactUs .Title span{
-	color: indianred;
+/* Embedded map sizing: fill the wrapper without adding iframe borders. */
+.map-frame iframe {
+    width: 100%;
+    min-height: 320px;
+    border: 0;
 }
 
-.map{
-	z-index: 20;
-	transform: translate(-5vw, 5vh);
-	width: 50vw;
-	height: 60vh;
-	margin-left: 0vw;
+/* Contact form grid: vertical rhythm for fields, button row, and status text. */
+.form-grid {
+    display: grid;
+    gap: 1rem;
 }
 
-.map iframe{
-	width: 80%;
-	height: 100%;
-	border-radius: 20px;
+/* Single form field group: label stacked above the matching input control. */
+.form-field {
+    display: grid;
+    gap: 0.45rem;
 }
 
-.form{
-	z-index: 20;
-	transform: translateY(-35vh);
-	width: 50vw;
-	height: 60vh;
-	margin-left: 10vw;
-	color: white;
+/* Form labels: stronger weight for clarity and accessibility. */
+.form-field label {
+    font-weight: 700;
 }
 
-.form input{
-	height: 2rem;
-	border-radius: 8px;
-	width: 40%;
-	padding-left: 0.5rem;
-	z-index: 50;
+/* Inputs and textarea: shared field styling across the static contact form. */
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
 }
 
-.form textarea{
-	border-radius: 8px;
-	padding: 0.5rem;
+/* Placeholder text: keep hint copy readable without overpowering the field value. */
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: var(--muted);
 }
 
-button{
-	width: 5rem;
-	height: 1.5rem;
-	border-radius: 12px;
+/* Focus styling: highlight active fields for keyboard and mouse users alike. */
+.form-field input:focus,
+.form-field textarea:focus {
+    outline: 2px solid rgba(255, 122, 47, 0.35);
+    outline-offset: 2px;
+    border-color: rgba(255, 122, 47, 0.6);
 }
 
-button:hover{
-	background-color: darkgrey;
-	color: white;
-	font-weight: 500;
-	font-size: 1rem;
-	cursor: pointer;
+/* Form action row: keeps the button and helper note aligned and wrapped as needed. */
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
 }
 
-.Sales{
-	font-size: 2rem;
-	margin-top: 13rem;
-	margin-left: 12vw;
-	color: white;
-	z-index: 25;
+/* Form helper and status copy: muted by default until JavaScript updates the message. */
+.form-note,
+.form-status {
+    margin: 0;
+    color: var(--muted);
 }
 
-
-
-.socials{
-	width: 100vw;
-	height: 25vh;
-	position: relative;
-	background-color: #000;
-	z-index: 50;
-	transform: translateY(-100vh);
+/* Error state: warm warning tone when form validation fails. */
+.form-status.is-error {
+    color: #ffb0a4;
 }
 
-.socialshome{
-	width: 100vw;
-	height: 25vh;
-	position: relative;
-	background-color: #000;
-	transform: translateY(35vh);
-	z-index: 50;
+/* Success state: accent tone when the mail client is about to open. */
+.form-status.is-success {
+    color: #ffd27a;
 }
 
-.socialsgallery{
-	width: 300vw;
-	height: 25vh;
-	position: relative;
-	background-color: #000;
-	transform: translateX(-100vw);
-	margin-top: 100vh;
-	z-index: 100;
+/* Tablet layout: stack major two-column sections into a single column. */
+@media (max-width: 980px) {
+    .content-grid,
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
 }
 
-
-.blue{
-	color: lightblue;
-}
-
-.purple{
-	color: purple;
-}
-
-.yellow{
-	color: yellow;
-}
-
-/************************************************
-                    Reviews
-************************************************/
-.Reviews{
-	z-index: 5;
-	color: white;
-	padding: 1rem;
-	margin-left: 1.5rem;
-	width: 30vw;
-	height: 50vh;
-	position: relative;
-	transform: translateY(-10vh);
-}
-
-.Reviews h2{
-	text-align: center;
-	padding: 30px;
-	font-size: 30px;
-	z-index: 50;
-	margin-left: 15rem;
-}
-
-
-
-.contnr{
-	width: 110%;
-	height: 50%;
-	position: relative;
-	top: 50%;
-	left: 50%;
-	background: linear-gradient(to right, #3f0000, #6b0000);
-	border-radius: 15px;
-	transform: translate(-20%, -110%);
-}
-
-.user-text{
-	position: absolute;
-	padding: 1rem;
-	width: 75%;
-}
-
-.circle{
-	position: absolute;
-	width: 20%;
-	height: 50%;
-	border-radius: 50%;
-	color: whitesmoke;
-	background-color: lightblue;
-	transform: translate(375%, 70%);
-	justify-content: center;
-	text-align: center;
-}
-
-.circle h1{
-	transform: translateY(16%);
-	font-size: 5rem;
-}
-
-.silver{
-	color: silver;
-	transform: translateX(-50vw);
+/* Phone layout: let the action row expand vertically for better touch comfort. */
+@media (max-width: 560px) {
+    .form-actions {
+        align-items: stretch;
+    }
 }

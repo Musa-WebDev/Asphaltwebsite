@@ -1,216 +1,289 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>About Us</title>
-	<link rel="stylesheet" type="text/css" href="page1style.css">
-	<link rel="stylesheet" type="text/css" href="info.css">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
-	<style type="text/css">
-		*{
-			font-family: 'Bebas Neue', cursive;
-			color: whitesmoke;
-			text-shadow: 0.5px 0.5px #000;
-			scroll-behavior: auto;
-		}
-	</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About and Contact | Asphalt 9 Fan Hub</title>
+    <meta
+        name="description"
+        content="Learn more about Asphalt 9 game modes, car tuning, and contact details on this refreshed static website."
+    >
+    <link rel="stylesheet" href="page1style.css">
+    <link rel="stylesheet" href="info.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+    <!-- Shared scripts: slider/contact helpers and scroll-based reveal animations. -->
+    <script src="slider.js" defer></script>
+    <script src="scroll-animations.js" defer></script>
 </head>
-<body class="load">
-	<header class="headerContain">	
-		<div class="logoimage2">
-			<img class="imgsrc" src="images/381-logo-13989142591.png">
-		</div>
-		<!--main nav-->
-		<nav class="links">
-			<img class="logo" src="images/9logo.png">
-			<a href="https://asphalt-9-legends.en.softonic.com/" class="download" target="_blank">Download Now</a>
-			<a class="home" href="index.html#home">Home</a>
-			
-			<a href="#" class="lnk">About</a>
-			<a href="#contactUs" class="lnk">Contact Us</a>
-			<a href="gallery.html" class="lnk">Gallery</a>
-			
-		</nav>
-		<!--background video-->
-		<hr>
-	</header>
-	
-	<div class="aboutcontainer">
-		<!--	background image	-->
-		<div class="pic">
-			<img class="homebg" src="images/images - 2022-09-20T204120.732.jpeg" width="100%" height="100%">
-		</div>
+<body class="page page-info">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-		<div class="grad"></div>
-		<div class="aboutpage" id="aboutpage">
-		
-			<section class="glass">
-				<section class="text appear">
-					<p>
-					Take on the most fearless drivers and become the next Asphalt Legend in this brand new arcade racing experience. In Asphalt 9: Legends, players will be able to take the wheel of over 50 prestigious dream cars across the most amazing real world locations. Complete hundreds of events in the solo Career mode and face up to 8 players in real time in the multiplayer mode. You can even create your own Race Club and recruit players to compete as a team to be the best in the world!
-					</p><br>
+    <!-- Header: shared site navigation for moving between the homepage, info page, and gallery. -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="brand" href="index.html">
+                <img class="brand__mark" src="images/9logo.png" alt="Asphalt 9 logo">
+                <span class="brand__text">Asphalt 9 Fan Hub</span>
+            </a>
 
-					<p>
-					<strong>A CONSOLE EXPERIENCE IN THE PALMS OF YOUR HANDS</strong>
-					Immerse yourself in this hyper-realistic arcade racing game, with meticulously detailed real cars, HDR techniques and stunning visual and particle effects that turn every race into a real blockbuster movie.<br><br>
+            <nav aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="info.html#overview" aria-current="page">About</a></li>
+                    <li><a href="info.html#modes">Modes</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="info.html#contact">Contact</a></li>
+                </ul>
+            </nav>
 
-					<strong>THE MOST PRESTIGIOUS CARS</strong>
-					Collect over 50 of the world’s most amazing speed machines. Each vehicle has been carefully selected based on its aesthetics and high performance to create the most desirable line-up of any Asphalt game to date.<br><br>
+            <a
+                class="button button--small"
+                href="https://asphalt-9-legends.en.softonic.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Download
+            </a>
+        </div>
+    </header>
 
-					<strong>CUSTOMISATION AT YOUR FINGERTIPS</strong>
-					Use the new car editor to define the exact colour and materials for your car. You can also pick the colour of the Rims and Brake Calipers and add carbon parts to fully customise your rides.<br><br>
+    <main id="main">
+        <!-- Hero: intro area that now animates the copy and summary panel into view. -->
+        <section class="hero hero--info">
+            <div class="hero__overlay"></div>
+            <div class="container hero__layout">
+                <div class="hero__copy reveal" data-direction="left" data-delay="80">
+                    <p class="eyebrow">About the Game</p>
+                    <h1>Big set pieces, bold cars, and a clear upgrade path.</h1>
+                    <p>
+                        This page now focuses on readable sections instead of stacked overlays. It keeps
+                        the same core ideas from the original version while improving navigation,
+                        accessibility, and content structure.
+                    </p>
+                </div>
 
-					<strong>BREATHTAKING LOCATIONS</strong>
-					Feel the thrill of gravity-defying races across 70 tracks in the most amazing real-world locations. Race around giant tornados in the American wilderness, avoid landslides in the Himalayas and hit the ramps to perform awesome stunts.
-					</p><br>
-				</section>
-				<section class="appear svg" >
-					<img src="images/images - 2022-09-20T203936.478.jpeg">
-				</section>
+                <aside class="hero__panel reveal" data-direction="right" data-delay="180" aria-label="Page overview">
+                    <div class="section-heading section-heading--compact">
+                        <p class="eyebrow">On This Page</p>
+                        <h2>Overview, modes, tuning, and contact.</h2>
+                    </div>
 
-				<section class="appear text2">
-					<h4>Game Modes</h4><br>
-					<p>
-						Classic: In Classic mode, the goal is to win the race (come in 1st, 2nd or 3rd depending on the race's goals).<br><br>
+                    <p class="card-copy">
+                        The contact section has also been rebuilt for a static site: no client-side SMTP
+                        secrets, cleaner form fields, and a fallback that opens the visitor's email app.
+                    </p>
+                </aside>
+            </div>
+        </section>
 
-						<span class="inf">Time Attack:</span> The race has a time limit. To win the race, the player has to cross the finish line before the timer runs out. More time is added to the timer when a checkpoint is reached or by collecting green clock pickups on the track.<br>
+        <!-- Overview section: the text and image cards animate from opposite sides to frame the content. -->
+        <section class="section" id="overview">
+            <div class="container">
+                <div class="section-heading reveal" data-direction="up">
+                    <p class="eyebrow">Overview</p>
+                    <h2>What makes Asphalt 9 such a memorable arcade racer?</h2>
+                    <p>
+                        The appeal comes from the way the game mixes approachable controls with flashy
+                        presentation and a strong sense of progression.
+                    </p>
+                </div>
 
-						<span class="inf">Hunted:</span>
- 						The race has a time limit. To win the race, the player has to escape in time or will be busted. Police vehicles are more durable than regular cars but can be taken down with a shockwave-knockdown, an aerial takedown, a landing knockdown or a 360. At the end of the race, the player has to successfully perform a stunt to finish the race. Failure to do so has the player's car crashing into a police barricade and losing the race.br><br>
+                <div class="content-grid">
+                    <article class="card content-card reveal" data-direction="left" data-delay="60">
+                        <h3>Console-style presentation on mobile and desktop</h3>
+                        <p>
+                            Asphalt 9 is built around spectacle. The races are fast, the environments are
+                            dramatic, and every event is designed to feel like a short action sequence.
+                        </p>
+                        <p>
+                            Prestigious vehicles, cinematic camera angles, and exaggerated track features
+                            give the game an identity that is very different from a grounded racing sim.
+                        </p>
+                    </article>
 
-						<span class="inf">Slipstream:</span>
- 						In Slipstream mode, the car behind can fill up the nitro tank by following the slipstream trail of the car ahead, allowing them to catch up easily.<br>
-					</p>
-				</section>
+                    <article class="card content-card reveal" data-direction="right" data-delay="140">
+                        <img
+                            src="images/images - 2022-09-20T203936.478.jpeg"
+                            alt="Asphalt 9 promotional racing scene"
+                            loading="lazy"
+                        >
+                    </article>
+                </div>
+            </div>
+        </section>
 
-				<section class="appear text3">
-					<h4>Car Tuning</h4><br>
-					<p>"Tuning" a car is required to get a car to higher stats. In 			addition to the performance rating, each car has a star rating 		hat increases the maximum performance rating and is unlocked by 	collecting model-specific blueprints.<br><br>
+        <!-- Modes section: each card reveals upward with a staggered delay for a cascading scroll effect. -->
+        <section class="section section--contrast" id="modes">
+            <div class="container">
+                <div class="section-heading reveal" data-direction="right">
+                    <p class="eyebrow">Game Modes</p>
+                    <h2>Different event types keep the pacing varied.</h2>
+                    <p>
+                        The original page already covered several mode types. This version keeps them, but
+                        presents each one as a separate card so the information is easier to scan.
+                    </p>
+                </div>
 
-						All cars in the game can be upgraded with blueprints called "Import parts." Every car has a base price for upgrading with these parts, and regardless of how many were already used, these do not increase in price. The 3 different import parts are as follows:<br><br>
+                <div class="mode-grid">
+                    <article class="card mode-card reveal" data-direction="up" data-delay="40">
+                        <h3>Classic</h3>
+                        <p>Finish in the target position and manage drifting, nitro, and traffic cleanly.</p>
+                    </article>
 
-						<span class="blue">Uncommon Blueprints</span><br>
-						<span class="purple">Rare Blueprints</span><br>
-						<span class="yellow">Epic Blueprints</span><br><br>
-						<span class="blue">Uncommon</span> import parts are parts that are shared with every car in the game. These parts can be used to upgrade any car without a class restriction.<br><br>
+                    <article class="card mode-card reveal" data-direction="up" data-delay="120">
+                        <h3>Time Attack</h3>
+                        <p>Beat the clock by reaching checkpoints, carrying momentum, and staying efficient.</p>
+                    </article>
 
-						<span class="purple">Rare</span> import parts are parts that are class-specific. There are still 4 different parts but now vary between each class. Some parts are only used for Class C, while others are only used for Class B.<br><br>
+                    <article class="card mode-card reveal" data-direction="up" data-delay="200">
+                        <h3>Hunted</h3>
+                        <p>Escape before time runs out while avoiding or disrupting aggressive pursuit vehicles.</p>
+                    </article>
 
-					</p>
-				</section>
-			</section>
-		
-			
-		</div>
-	</div>
+                    <article class="card mode-card reveal" data-direction="up" data-delay="280">
+                        <h3>Slipstream</h3>
+                        <p>Use the airflow behind opponents to charge nitro faster and close gaps at speed.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-	<div class="contactUs load" id="contactUs">
+        <!-- Progression section: paired cards that slide in from different sides as the user continues down. -->
+        <section class="section">
+            <div class="container content-grid">
+                <article class="card content-card reveal" data-direction="left">
+                    <div class="section-heading section-heading--compact">
+                        <p class="eyebrow">Car Tuning</p>
+                        <h2>Progression works best when upgrades feel meaningful.</h2>
+                    </div>
 
-		<div class="pic">
-			<img class="homebg img" src="images/images - 2022-09-20T210453.675.jpeg" width="100%" height="100%">
-		</div>
+                    <p>
+                        Tuning improves performance ratings and helps a car remain competitive in tougher
+                        events. Blueprint collection, part upgrades, and class-specific materials create a
+                        clear sense of long-term progression.
+                    </p>
 
-		<div class="grad"></div>
+                    <ul class="checklist">
+                        <li>Uncommon parts support broad upgrades across the garage</li>
+                        <li>Rare parts become more class-specific as progression increases</li>
+                        <li>Epic parts feel premium and encourage targeted improvements</li>
+                    </ul>
+                </article>
 
-		<section class="Title">
-			<span>Contact </span>us
-		</section>
-		<section class="Sales">
-			<h2 class="silvr">Gameloft offices</h2>
-		</section>
+                <article class="card review-card reveal" data-direction="right" data-delay="120">
+                    <div class="section-heading section-heading--compact">
+                        <p class="eyebrow">Player Perspective</p>
+                        <h2>Why fans keep returning.</h2>
+                    </div>
 
-		<section class="Reviews">
-			<h2>Reviews:</h2>
+                    <blockquote>
+                        “The game feels fun first. Even when progression takes time, the mix of speed,
+                        visuals, and event variety makes it easy to jump back in for another run.”
+                    </blockquote>
+                    <cite>Fan community sentiment, paraphrased from public review themes</cite>
+                    <p class="card-copy">
+                        This replaces the original wall of text with a shorter, more readable summary
+                        while avoiding dated copy problems and formatting glitches.
+                    </p>
+                </article>
+            </div>
+        </section>
 
-			<div class="contnr">
-				<div class="user-text">
-					<h3>Henrico Lewin</h3><br>
-					<p>
-						Absolutely loving this game! The blueprint grind is a bit much, so waiting on the new seasons to max out most of my cars. Other than that, great time killer. *2022 update* With the different game modes on offer, it becomes easier to obtain and upgrade cars without having to spend actualmoney. Some might complain that it's pay to win but the game is meant to be fun first, competitive after. Overall, STILL a great game. worth 5 stars!
-					</p><br>
-					<a class="lnk" href="https://justuseapp.com/en/app/805603214/asphalt-9-legends/reviews#reviews" target="_blank">more reviews</a>
-				</div>
-				<div class="circle">
-					<h1>H</h1>
-				</div>
-			</div>
+        <!-- Contact section: the detail card and form both reveal with directional motion for a final scroll moment. -->
+        <section class="section section--contrast" id="contact">
+            <div class="container">
+                <div class="section-heading reveal" data-direction="up">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Reach out without exposing SMTP secrets in the browser.</h2>
+                    <p>
+                        The old form embedded a public email token. This version validates the form and
+                        opens the visitor's mail app instead, which is a safer fit for a static website.
+                    </p>
+                </div>
 
-		</section>
+                <div class="contact-layout">
+                    <div class="card contact-card reveal" data-direction="left" data-delay="60">
+                        <h3>Contact Details</h3>
+                        <p>
+                            Use the form to prepare an email, or contact the site owner directly using
+                            the address below.
+                        </p>
 
-		
+                        <div class="contact-list">
+                            <p><strong>Email:</strong> <a href="mailto:12664@ctucareer.co.za">12664@ctucareer.co.za</a></p>
+                            <p><strong>Focus:</strong> Website questions, feedback, and fan-site updates</p>
+                        </div>
 
+                        <div class="map-frame">
+                            <iframe
+                                src="https://www.google.com/maps/d/u/0/embed?mid=1qAXMWMVPI-Uxv-jDocPCee8H4yZP2hg&ehbc=2E312F"
+                                title="Gameloft office locations map"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                            ></iframe>
+                        </div>
+                    </div>
 
-		<section class="map">
-			<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1qAXMWMVPI-Uxv-jDocPCee8H4yZP2hg&ehbc=2E312F" width="640" height="480"></iframe>
-		</section>
+                    <!-- Contact form: validated in JavaScript, then opened as a pre-filled email draft. -->
+                    <form
+                        id="contact-form"
+                        class="card form-card reveal"
+                        data-direction="right"
+                        data-delay="140"
+                        data-recipient="12664@ctucareer.co.za"
+                    >
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="name">Name</label>
+                                <input id="name" name="name" type="text" autocomplete="name" required>
+                            </div>
 
-		<section class="form">
+                            <div class="form-field">
+                                <label for="email">Email</label>
+                                <input id="email" name="email" type="email" autocomplete="email" required>
+                            </div>
 
-			<script type="text/javascript" src="https://smtpjs.com/v3/smtp.js">
-				
-			</script>
+                            <div class="form-field">
+                                <label for="message">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="8"
+                                    placeholder="Tell us what you want to ask about the site."
+                                    required
+                                ></textarea>
+                            </div>
 
-			<p><em>Send us an email for any enquiries:</em></p>
-			<form class="submission">
-				<h4>Name:</h4>
-				<input id="name" class="name" type="text" name="Name" width="100px"><br>
-				<h4>Email:</h4>
-				<input id="email" class="email" type="text" name="email" width="100px"><br><br>
-				<textarea id="mailtext" class="message" rows="12" cols="53"></textarea>
-			</form>
-			<button id="submit" type="submit" >Send</button>
-			
-			
-			<script type="text/javascript" src="https://smtpjs.com/v3/smtp.js">	
-			</script>
-			<script type="text/javascript">
-				const form = document.querySelector('.submission');
+                            <div class="form-actions">
+                                <button class="button" type="submit">Open Email App</button>
+                                <p class="form-note">Your default mail app will open with the message pre-filled.</p>
+                            </div>
 
-				function sendMsg(e){
-					e.preventDefault();
-					
-					const name = document.querySelector('.name'),
-						email = document.querySelector('.email'),
-						msg = document.querySelector('.message');
+                            <p class="form-status" aria-live="polite"></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
 
-					//function to send
-					Email.send({
-    					SecureToken : "f222ee83-8980-4a31-b3a0-4bcb1ed523b5",
-    					To : '12664@ctucareer.co.za',
-    					From : email.value,
-    					Subject : "Web Contact",
-   						Body : msg.value
-					}).then(
-  						message => alert(message)
-					);
-				}
+    <!-- Footer: repeated navigation and a shared year that is filled in by JavaScript. -->
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <div>
+                <p class="footer__title">Asphalt 9 Fan Hub</p>
+                <p class="footer__meta">Responsive static site refresh.</p>
+            </div>
 
-				form.addEventListener('submit', sendMsg);
+            <nav class="footer__nav" aria-label="Footer">
+                <a href="index.html">Home</a>
+                <a href="info.html#overview">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="info.html#contact">Contact</a>
+            </nav>
 
-			</script>
-		</section>
-	</div>
-	<footer class="socials">
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
-	<style type="text/css">
-		*{
-			font-family: 'Bebas Neue', cursive;
-		}
-	</style>
-		<div class="f-links">
-			<img class="logo" src="images/9logo.png">
-			<a href="https://asphalt-9-legends.en.softonic.com/" class="download" target="_blank">Download Now</a>
-			<a class="home" href="#homepage">Home</a>
-			
-			<a href="info.html" class="lnk">About</a>
-			<a href="info.html" class="lnk">Contact Us</a>
-			<a href="gallery.html" class="lnk">Gallery</a>
-		</div>
-	</footer>
+            <p class="footer__meta">&copy; <span data-year></span> Asphalt 9 Fan Hub</p>
+        </div>
+    </footer>
 </body>
 </html>
